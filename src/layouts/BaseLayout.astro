@@ -80,8 +80,13 @@ const jsonLd = type === 'article'
     <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)} />
     {GA_MEASUREMENT_ID && (
       <>
-        <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}></script>
-        <script is:inline define:vars={{ gaId: GA_MEASUREMENT_ID }}>
+        <script is:inline define:vars={{ gaId: GA_MEASUREMENT_ID, liveHost: new URL(SITE_URL).hostname }}>
+          // Only load GA on the production host, never on localhost/LAN previews.
+          if (location.hostname === liveHost) {
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=' + gaId;
+          document.head.appendChild(s);
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           window.gtag = gtag;
@@ -93,6 +98,7 @@ const jsonLd = type === 'article'
             if (!a) return;
             gtag('event', 'affiliate_click', { link_url: a.href, page_path: location.pathname, transport_type: 'beacon' });
           }, true);
+          }
         </script>
       </>
     )}
