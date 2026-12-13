@@ -87,12 +87,6 @@ thumbnail: "https://cdn-blog.lovizu.com/bloa/coupang/2026/05/rototobebe-anti-ref
 
 <p data-price-check style="text-align:center;margin:1.5rem 0 0.5rem;"><b>💰 62,900원 (최저가 62,900원)</b><br><span style="font-size:12px;color:#777;">2026-11-14 폴센트 기준 · 최저가는 최근 2개월 기록, 구매 전 쿠팡에서 다시 확인하세요</span></p>
 
-<div style="text-align: center; margin: 2rem 0 0.75rem;">
-  <a href="https://link.coupang.com/a/eacqTzZlca" rel="nofollow sponsored noopener" style="display: inline-block; padding: 0.85rem 1.25rem; border-radius: 999px; background: #f97316; color: #fff; font-weight: 700; text-decoration: none; box-shadow: 0 8px 20px rgba(249, 115, 22, 0.22);">
-    👉 로토토베베 역류방지쿠션 쿠팡에서 보기
-  </a>
-</div>
-
 <p style="text-align: center; margin-top: 0.25rem; font-size: 0.78rem; color: #777;">
   <small>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</small>
 </p>
